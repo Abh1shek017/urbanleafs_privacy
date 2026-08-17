@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - UrbanLeafs</title>
+    <meta name="description" content="Privacy Policy for UrbanLeafs - Business & Nursery Management Platform. Learn how we collect, protect, and manage your data.">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #10b981;
+            --primary-dark: #059669;
+            --primary-light: #d1fae5;
+            --primary-gradient: linear-gradient(135deg, #10b981 0%, #047857 100%);
+            --accent: #34d399;
+            
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-nav: rgba(255, 255, 255, 0.88);
+            --bg-subtle: #f1f5f9;
+            
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --text-light: #94a3b8;
+            
+            --border: #e2e8f0;
+            --border-highlight: #cbd5e1;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+            
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            
+            --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-body: #090d16;
+                --bg-card: #111827;
+                --bg-nav: rgba(17, 24, 39, 0.88);
+                --bg-subtle: #1f2937;
+                
+                --text-main: #f9fafb;
+                --text-muted: #9ca3af;
+                --text-light: #6b7280;
+                
+                --border: #1f2937;
+                --border-highlight: #374151;
+                --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+                --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+                --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+            }
+        }
+
+        /* Forced dark mode support class if toggled */
+        body.dark-theme {
+            --bg-body: #090d16;
+            --bg-card: #111827;
+            --bg-nav: rgba(17, 24, 39, 0.88);
+            --bg-subtle: #1f2937;
+            --text-main: #f9fafb;
+            --text-muted: #9ca3af;
+            --text-light: #6b7280;
+            --border: #1f2937;
+            --border-highlight: #374151;
+        }
+
+        body.light-theme {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-nav: rgba(255, 255, 255, 0.88);
+            --bg-subtle: #f1f5f9;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --text-light: #94a3b8;
+            --border: #e2e8f0;
+            --border-highlight: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* Top Navigation Bar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background: var(--bg-nav);
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 1.5rem;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 800;
+            font-size: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--primary-gradient);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .theme-toggle-btn {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 0.45rem 0.85rem;
+            border-radius: var(--radius-full);
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: var(--transition);
+        }
+
+        .theme-toggle-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(180deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0) 100%);
+            padding: 4rem 1.5rem 2.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(16, 185, 129, 0.12);
+            color: var(--primary-dark);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.3rem 0.85rem;
+            border-radius: var(--radius-full);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.25rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .badge {
+                color: var(--accent);
+            }
+        }
+
+        body.dark-theme .badge {
+            color: var(--accent);
+        }
+
+        .hero h1 {
+            font-size: 2.75rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--text-main) 60%, var(--primary-dark) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .meta-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .meta-info span {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        /* Layout Grid */
+        .main-container {
+            max-width: 1200px;
+            margin: 2.5rem auto 4rem;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 280px minmax(0, 1fr);
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        /* Sticky Sidebar / Table of Contents */
+        .sidebar {
+            position: sticky;
+            top: 5.5rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            max-height: calc(100vh - 7rem);
+            overflow-y: auto;
+        }
+
+        .sidebar-title {
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .toc-link {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 0.4rem 0.6rem;
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+            line-height: 1.4;
+        }
+
+        .toc-link:hover, .toc-link.active {
+            color: var(--primary);
+            background: rgba(16, 185, 129, 0.08);
+            font-weight: 600;
+            transform: translateX(3px);
+        }
+
+        /* Content Area */
+        .content {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .section {
+            margin-bottom: 3.5rem;
+            scroll-margin-top: 6rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-number {
+            width: 32px;
+            height: 32px;
+            border-radius: var(--radius-sm);
+            background: rgba(16, 185, 129, 0.12);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .section h2 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: -0.02em;
+        }
+
+        .section h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin: 1.5rem 0 0.75rem;
+        }
+
+        .section p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 0.97rem;
+        }
+
+        .section ul, .section ol {
+            margin: 0.75rem 0 1.25rem 1.25rem;
+            color: var(--text-muted);
+            font-size: 0.97rem;
+        }
+
+        .section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .section strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* Callout Boxes */
+        .callout {
+            border-radius: var(--radius-md);
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--primary);
+            background: var(--bg-subtle);
+        }
+
+        .callout-warning {
+            border-left-color: #f59e0b;
+            background: rgba(245, 158, 11, 0.08);
+        }
+
+        .callout-danger {
+            border-left-color: #ef4444;
+            background: rgba(239, 68, 68, 0.08);
+        }
+
+        .callout-info {
+            border-left-color: #3b82f6;
+            background: rgba(59, 130, 246, 0.08);
+        }
+
+        .callout-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 0.35rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .callout p {
+            margin-bottom: 0;
+            font-size: 0.92rem;
+        }
+
+        /* Tables */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
+        th {
+            background: var(--bg-subtle);
+            color: var(--text-main);
+            font-weight: 700;
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Key-Value / Permissions Grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .feature-card {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            border-color: var(--border-highlight);
+            transform: translateY(-2px);
+        }
+
+        .feature-card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .feature-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        /* Step Guide */
+        .step-list {
+            list-style: none;
+            counter-reset: step-counter;
+            margin: 1.5rem 0;
+            padding: 0;
+        }
+
+        .step-item {
+            counter-increment: step-counter;
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2rem;
+            height: 2rem;
+            background: var(--primary-gradient);
+            color: white;
+            font-weight: 700;
+            font-size: 0.85rem;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 6px rgba(16, 185, 129, 0.25);
+        }
+
+        .step-item strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: var(--text-main);
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(5, 150, 105, 0.03) 100%);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        .contact-link {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            background: var(--bg-card);
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 44px;
+            height: 44px;
+            background: var(--primary);
+            color: white;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-lg);
+            cursor: pointer;
+            border: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 90;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 960px) {
+            .main-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .content {
+                padding: 2rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.15rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero {
+                padding: 2.5rem 1rem 1.75rem;
+            }
+
+            .hero h1 {
+                font-size: 1.85rem;
+            }
+
+            .content {
+                padding: 1.5rem 1.1rem;
+            }
+
+            .section h2 {
+                font-size: 1.25rem;
+            }
+
+            .meta-info {
+                flex-direction: column;
+                gap: 0.4rem;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            .navbar, .sidebar, .theme-toggle-btn, .back-to-top, footer {
+                display: none !important;
+            }
+
+            body {
+                background: white !important;
+                color: black !important;
+            }
+
+            .content {
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon">🌿</div>
+                <span>UrbanLeafs</span>
+            </a>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Theme">
+                    <span id="themeIcon">🌓</span>
+                    <span id="themeText">Theme</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="badge">Legal & Compliance Document</div>
+            <h1>Privacy Policy</h1>
+            <p>We are dedicated to safeguarding your operational records, employee metrics, and business data through strict enterprise isolation.</p>
+            <div class="meta-info">
+                <span><strong>Application:</strong> UrbanLeafs</span>
+                <span>•</span>
+                <span><strong>Effective Date:</strong> May 1, 2026</span>
+                <span>•</span>
+                <span><strong>Last Updated:</strong> May 2026</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        
+        <!-- Sticky Navigation / Table of Contents -->
+        <aside class="sidebar">
+            <div class="sidebar-title">Table of Contents</div>
+            <ul class="toc-list">
+                <li><a href="#introduction" class="toc-link">1. Overview & Scope</a></li>
+                <li><a href="#information-we-collect" class="toc-link">2. Information We Collect</a></li>
+                <li><a href="#device-permissions" class="toc-link">3. Device Permissions</a></li>
+                <li><a href="#how-we-use-data" class="toc-link">4. How We Use Data</a></li>
+                <li><a href="#multi-tenancy" class="toc-link">5. Data Sandboxing & Isolation</a></li>
+                <li><a href="#third-party-services" class="toc-link">6. Third-Party Services</a></li>
+                <li><a href="#data-security" class="toc-link">7. Data Security & Storage</a></li>
+                <li><a href="#user-rights" class="toc-link">8. User Rights & Data Control</a></li>
+                <li><a href="#account-deletion" class="toc-link">9. Account & Data Deletion</a></li>
+                <li><a href="#children-privacy" class="toc-link">10. Children's Privacy</a></li>
+                <li><a href="#policy-changes" class="toc-link">11. Policy Changes</a></li>
+                <li><a href="#contact-us" class="toc-link">12. Contact & Grievances</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <article class="content">
+
+            <!-- 1. Introduction -->
+            <section id="introduction" class="section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <h2>Overview & Scope</h2>
+                </div>
+                <p>Welcome to <strong>UrbanLeafs</strong> ("we", "our", or "us"). UrbanLeafs is an enterprise business and nursery management mobile application developed to help agricultural businesses, plant nurseries, and small-to-medium enterprises streamline their daily operations, inventory stock, workforce attendance, customer orders, payment tracking, and balance sheets.</p>
+                <p>This Privacy Policy explains how UrbanLeafs collects, stores, uses, and safeguards information when you access or use our mobile application and related backend services. By installing, registering with, or utilizing UrbanLeafs, you acknowledge and agree to the data practices described in this document.</p>
+                
+                <div class="callout callout-info">
+                    <div class="callout-title">
+                        <span>🔒</span> Core Privacy Promise
+                    </div>
+                    <p>UrbanLeafs is built for business operations. We <strong>never sell, rent, monetize, or broker</strong> your operational records, financial data, worker rosters, or client information to third-party advertising networks or data brokers.</p>
+                </div>
+            </section>
+
+            <!-- 2. Information We Collect -->
+            <section id="information-we-collect" class="section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <h2>Information We Collect</h2>
+                </div>
+                <p>We collect only the data strictly necessary to provide and optimize UrbanLeafs' operational and management capabilities.</p>
+
+                <h3>A. Account & Profile Information</h3>
+                <ul>
+                    <li><strong>Authentication Details:</strong> Username / Account ID, encrypted password, role designation (Admin, Manager, Regular User), and assigned Factory/Tenant Identifier (<code>factoryId</code>).</li>
+                    <li><strong>Profile Photos:</strong> Optional profile picture uploaded by administrators or users.</li>
+                </ul>
+
+                <h3>B. Operational & Business Data (User-Provided)</h3>
+                <p>UrbanLeafs securely stores the business data entered by authorized users belonging to your enterprise:</p>
+                <ul>
+                    <li><strong>Inventory & Stock Data:</strong> Plant species, item names, categories, quantities, unit metrics (kg, pcs, liters, units), pricing, and product photos.</li>
+                    <li><strong>Worker & Staff Records:</strong> Worker names, wages, role assignments, contact numbers, and daily shift attendance logs (morning, afternoon, full-day, half-day).</li>
+                    <li><strong>Customer & Order Details:</strong> Customer contact names, phone numbers, delivery addresses, order histories, and ledger dues.</li>
+                    <li><strong>Financial & Expense Records:</strong> Daily operational costs, categorized expenses (raw materials, transport, labor, utilities), cash/online payment logs, and balance sheet calculations.</li>
+                </ul>
+
+                <h3>C. Automatically Collected Technical Information</h3>
+                <ul>
+                    <li><strong>Device Diagnostics:</strong> Device model, operating system version, unique device tokens for crash telemetry, and network connection status required for real-time cloud synchronization.</li>
+                </ul>
+            </section>
+
+            <!-- 3. Device Permissions -->
+            <section id="device-permissions" class="section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <h2>Device Permissions & Why We Need Them</h2>
+                </div>
+                <p>To support key operational workflows, UrbanLeafs requests certain system permissions on your Android device. Each permission is requested in context and used solely for its stated purpose:</p>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Permission</th>
+                                <th>Purpose in UrbanLeafs</th>
+                                <th>Mandatory?</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Camera & Photos / Storage</strong></td>
+                                <td>Allows users to take photos of plant inventory, capture receipts for expense auditing, and upload profile pictures.</td>
+                                <td>Optional (Prompted on feature use)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Phone / Dialing (CALL_PHONE / DIAL)</strong></td>
+                                <td>Enables one-tap phone calls to customers or workers directly from order and directory screens within the app.</td>
+                                <td>Optional (User-triggered only)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Internet & Network State</strong></td>
+                                <td>Required to securely communicate with Cloud Firestore and Firebase Authentication to sync data in real-time.</td>
+                                <td>Mandatory for Cloud Sync</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. How We Use Data -->
+            <section id="how-we-use-data" class="section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <h2>How We Use Your Information</h2>
+                </div>
+                <p>The information collected in UrbanLeafs is processed for the following legitimate business purposes:</p>
+                <div class="card-grid">
+                    <div class="feature-card">
+                        <div class="feature-card-header">📊 Operations & Reporting</div>
+                        <p>Generate real-time balance sheets, calculate worker wages, and maintain inventory balances across your business.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">🔐 Role-Based Access</div>
+                        <p>Enforce strict permission gates between Admin, Manager, and Staff user tiers within your organization.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">⚡ Real-time Synchronization</div>
+                        <p>Instantly synchronize stock levels and order updates among all logged-in managers and supervisors.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">🛡️ Security & Integrity</div>
+                        <p>Prevent unauthorized access, verify tenant permissions, and monitor technical crash logs for stability.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Multi-Tenancy & Data Isolation -->
+            <section id="multi-tenancy" class="section">
+                <div class="section-header">
+                    <div class="section-number">5</div>
+                    <h2>Multi-Tenancy Sandboxing & Isolation</h2>
+                </div>
+                <p>UrbanLeafs employs an architectural isolation model. Each nursery or business entity operates as an independent tenant under a distinct <code>factoryId</code>.</p>
+                
+                <div class="callout callout-info">
+                    <div class="callout-title">
+                        <span>🏢</span> Strict Workspace Segregation
+                    </div>
+                    <p>Information entered by one nursery or organization is completely invisible and unreachable to other organizations. All Firestore database read/write queries are strictly partitioned and validated against your authenticated tenant credential.</p>
+                </div>
+            </section>
+
+            <!-- 6. Third-Party Services -->
+            <section id="third-party-services" class="section">
+                <div class="section-header">
+                    <div class="section-number">6</div>
+                    <h2>Third-Party Services & Infrastructure</h2>
+                </div>
+                <p>UrbanLeafs utilizes industry-leading cloud infrastructure provided by Google Cloud Platform and Firebase. These providers process data under strict data privacy agreements:</p>
+                <ul>
+                    <li>
+                        <strong>Google Firebase (Authentication, Cloud Firestore, Cloud Storage):</strong> Used for secure identity management, real-time database persistence, and encrypted media storage.<br>
+                        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="contact-link">Google Privacy Policy &rarr;</a>
+                    </li>
+                    <li>
+                        <strong>Google Fonts:</strong> Used to render consistent, clean user interface typography.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 7. Data Security & Storage -->
+            <section id="data-security" class="section">
+                <div class="section-header">
+                    <div class="section-number">7</div>
+                    <h2>Data Security & Storage Retention</h2>
+                </div>
+                <p>We treat your data security with utmost priority:</p>
+                <ul>
+                    <li><strong>Transport Layer Security:</strong> All communications between the UrbanLeafs app and cloud databases are encrypted in transit using industry-standard TLS/SSL encryption.</li>
+                    <li><strong>Access Control:</strong> Database security rules strictly forbid unauthorized read or write access across tenants.</li>
+                    <li><strong>Data Retention:</strong> Operational records and transaction sheets are retained for as long as your organization maintains an active account on UrbanLeafs. When an organization or account is deleted, associated records are purged from active databases according to our retention protocol.</li>
+                </ul>
+            </section>
+
+            <!-- 8. User Rights & Data Control -->
+            <section id="user-rights" class="section">
+                <div class="section-header">
+                    <div class="section-number">8</div>
+                    <h2>Your Rights & Data Control</h2>
+                </div>
+                <p>Depending on your jurisdiction (including GDPR, CCPA/CPRA, and India's Digital Personal Data Protection Act), you have the following rights regarding your personal and operational data:</p>
+                <ul>
+                    <li><strong>Right to Access & Review:</strong> You can view all your stored inventory, ledger, and profile information inside the app at any time.</li>
+                    <li><strong>Right to Rectification:</strong> You can modify and correct erroneous entries directly through the relevant app modules.</li>
+                    <li><strong>Right to Data Portability / Export:</strong> Administrators can request an export of their operational entries in machine-readable formats (JSON/CSV).</li>
+                    <li><strong>Right to Erasure / Deletion:</strong> You have the absolute right to request the total deletion of your user account and all affiliated organization data.</li>
+                </ul>
+            </section>
+
+            <!-- 9. Account & Data Deletion -->
+            <section id="account-deletion" class="section">
+                <div class="section-header">
+                    <div class="section-number">9</div>
+                    <h2>Account & Data Deletion (Google Play Compliance)</h2>
+                </div>
+                <p>In accordance with Google Play and Apple App Store policies, users can request the permanent deletion of their account and associated operational records.</p>
+
+                <div class="callout callout-warning">
+                    <div class="callout-title">
+                        <span>⚠️</span> Important Notice on Deletion
+                    </div>
+                    <p>Deleting your account permanently removes your login credentials, profile pictures, worker logs, customer dues, and balance sheet records. This action cannot be reversed once processed.</p>
+                </div>
+
+                <h3>How to Request Account & Data Deletion:</h3>
+                <ol class="step-list">
+                    <li class="step-item">
+                        <strong>In-App Deletion Request:</strong>
+                        Open UrbanLeafs &rarr; Navigate to <em>Settings</em> &rarr; <em>Legal & Compliance</em> / <em>Privacy Settings</em> &rarr; Tap <em>Request Account Deletion</em>.
+                    </li>
+                    <li class="step-item">
+                        <strong>Direct Support / Administrator Request:</strong>
+                        Submit a formal deletion request directly through your organization administrator or via the in-app support desk specifying your username and registered organization/factory name.
+                    </li>
+                    <li class="step-item">
+                        <strong>Verification & Processing:</strong>
+                        Our support team will verify your ownership credentials and process the permanent deletion of your account and associated records within <strong>7 business days</strong>.
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 10. Children's Privacy -->
+            <section id="children-privacy" class="section">
+                <div class="section-header">
+                    <div class="section-number">10</div>
+                    <h2>Children's Privacy</h2>
+                </div>
+                <p>UrbanLeafs is a business-to-business enterprise management platform intended solely for authorized adult personnel, business owners, and staff members. Our application is not directed to children under the age of 13 (or under 18 where applicable by law). We do not knowingly solicit or collect personal information from children. If we become aware that any information has been gathered from a minor without verified parental/guardian consent, we will promptly delete it.</p>
+            </section>
+
+            <!-- 11. Policy Changes -->
+            <section id="policy-changes" class="section">
+                <div class="section-header">
+                    <div class="section-number">11</div>
+                    <h2>Changes to This Privacy Policy</h2>
+                </div>
+                <p>We may update this Privacy Policy periodically to reflect enhancements in app functionality, regulatory adjustments, or changes in cloud infrastructure. When modifications are published, the "Last Updated" date at the top of this document will be revised. We encourage users to periodically check this page for any updates.</p>
+            </section>
+
+            <!-- 12. Contact Us -->
+            <section id="contact-us" class="section">
+                <div class="section-header">
+                    <div class="section-number">12</div>
+                    <h2>Contact Us & Grievance Redressal</h2>
+                </div>
+                <p>If you have any questions, concerns, feedback, or grievance requests concerning this Privacy Policy or our data handling practices, please contact our support team:</p>
+
+                <div class="contact-box">
+                    <div class="contact-item">
+                        <span>💬</span>
+                        <span><strong>Official Support Channel:</strong> In-App Help & Support Desk / Organization Administrator</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>🌿</span>
+                        <span><strong>Application Name:</strong> UrbanLeafs</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>⏱️</span>
+                        <span><strong>Response Time:</strong> Typically within 24 to 48 business hours</span>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top" aria-label="Back to Top">
+        ↑
+    </button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="brand" style="justify-content: center;">
+                <div class="brand-icon" style="width:28px;height:28px;font-size:0.9rem;">🌿</div>
+                <span>UrbanLeafs</span>
+            </div>
+            <p>&copy; 2026 UrbanLeafs. All rights reserved. Designed for reliable, secure enterprise management.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts (Theme Toggle, Active Scroll Highlight, Back-to-Top) -->
+    <script>
+        // Theme Toggle Logic
+        const themeToggleBtn = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeText = document.getElementById('themeText');
+
+        // Check stored or system preference
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme) {
+            document.body.classList.add(currentTheme);
+            updateThemeUI(currentTheme === 'dark-theme');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            const isDark = document.body.classList.toggle('dark-theme');
+            if (isDark) {
+                document.body.classList.remove('light-theme');
+                localStorage.setItem('theme', 'dark-theme');
+            } else {
+                document.body.classList.add('light-theme');
+                localStorage.setItem('theme', 'light-theme');
+            }
+            updateThemeUI(isDark);
+        });
+
+        function updateThemeUI(isDark) {
+            themeIcon.textContent = isDark ? '☀️' : '🌙';
+            themeText.textContent = isDark ? 'Light' : 'Dark';
+        }
+
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Highlight Active Table of Contents link on Scroll
+        const sections = document.querySelectorAll('.section');
+        const navLinks = document.querySelectorAll('.toc-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
