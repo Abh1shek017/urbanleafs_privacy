@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - UrbanLeafs</title>
-    <meta name="description" content="Privacy Policy for UrbanLeafs - Business & Nursery Management Platform. Learn how we collect, protect, and manage your data.">
+    <meta name="description" content="Privacy Policy for UrbanLeafs - Factory & Manufacturing Management Android App. Learn how we collect, protect, and manage your data.">
     <meta name="robots" content="index, follow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -706,13 +706,13 @@
         <div class="hero-container">
             <div class="badge">Legal & Compliance Document</div>
             <h1>Privacy Policy</h1>
-            <p>We are dedicated to safeguarding your operational records, employee metrics, and business data through strict enterprise isolation.</p>
+            <p>We are dedicated to safeguarding your factory records, worker attendance, production logs, and business data through strict tenant isolation.</p>
             <div class="meta-info">
-                <span><strong>Application:</strong> UrbanLeafs</span>
+                <span><strong>Application:</strong> UrbanLeafs (Android)</span>
                 <span>•</span>
-                <span><strong>Effective Date:</strong> May 1, 2026</span>
+                <span><strong>Package:</strong> com.urbanleafs.app</span>
                 <span>•</span>
-                <span><strong>Last Updated:</strong> May 2026</span>
+                <span><strong>Last Updated:</strong> December 17, 2026</span>
             </div>
         </div>
     </section>
@@ -748,8 +748,8 @@
                     <div class="section-number">1</div>
                     <h2>Overview & Scope</h2>
                 </div>
-                <p>Welcome to <strong>UrbanLeafs</strong> ("we", "our", or "us"). UrbanLeafs is an enterprise business and nursery management mobile application developed to help agricultural businesses, plant nurseries, and small-to-medium enterprises streamline their daily operations, inventory stock, workforce attendance, customer orders, payment tracking, and balance sheets.</p>
-                <p>This Privacy Policy explains how UrbanLeafs collects, stores, uses, and safeguards information when you access or use our mobile application and related backend services. By installing, registering with, or utilizing UrbanLeafs, you acknowledge and agree to the data practices described in this document.</p>
+                <p>Welcome to <strong>UrbanLeafs</strong> ("we", "our", or "us"). UrbanLeafs is an Android-only factory and manufacturing management application developed to help small-to-medium manufacturing units streamline daily production logs, raw material and finished goods inventory, worker shift attendance, customer orders, payments, expenses, and balance sheets.</p>
+                <p>This Privacy Policy explains how UrbanLeafs collects, stores, uses, and safeguards information when you use our Android application. By installing or using UrbanLeafs, you agree to the data practices described in this document.</p>
                 
                 <div class="callout callout-info">
                     <div class="callout-title">
@@ -776,15 +776,15 @@
                 <h3>B. Operational & Business Data (User-Provided)</h3>
                 <p>UrbanLeafs securely stores the business data entered by authorized users belonging to your enterprise:</p>
                 <ul>
-                    <li><strong>Inventory & Stock Data:</strong> Plant species, item names, categories, quantities, unit metrics (kg, pcs, liters, units), pricing, and product photos.</li>
-                    <li><strong>Worker & Staff Records:</strong> Worker names, wages, role assignments, contact numbers, and daily shift attendance logs (morning, afternoon, full-day, half-day).</li>
-                    <li><strong>Customer & Order Details:</strong> Customer contact names, phone numbers, delivery addresses, order histories, and ledger dues.</li>
-                    <li><strong>Financial & Expense Records:</strong> Daily operational costs, categorized expenses (raw materials, transport, labor, utilities), cash/online payment logs, and balance sheet calculations.</li>
+                    <li><strong>Inventory & Production Data:</strong> Product names, sizes, raw materials, finished goods quantities, unit metrics (e.g., Bora, Roll, Kg), daily production logs, and low-stock thresholds.</li>
+                    <li><strong>Worker & Staff Records:</strong> Worker names, wages, role assignments, contact numbers, and daily shift attendance logs (morning and afternoon shifts).</li>
+                    <li><strong>Customer & Order Details:</strong> Customer names, phone numbers, shop names, addresses, optional GST numbers, order histories, and ledger dues.</li>
+                    <li><strong>Financial & Expense Records:</strong> Daily operational expenses, payment logs, and balance sheet summaries.</li>
                 </ul>
 
-                <h3>C. Automatically Collected Technical Information</h3>
+                <h3>C. Technical Information</h3>
                 <ul>
-                    <li><strong>Device Diagnostics:</strong> Device model, operating system version, unique device tokens for crash telemetry, and network connection status required for real-time cloud synchronization.</li>
+                    <li><strong>Authentication & Sync:</strong> Basic network connectivity required to authenticate users and synchronize factory records in real time via Firebase. UrbanLeafs does <strong>not</strong> use Advertising IDs (`AD_ID`), third-party ad SDKs, or cross-app tracking.</li>
                 </ul>
             </section>
 
@@ -807,8 +807,8 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td><strong>Camera & Photos / Storage</strong></td>
-                                <td>Allows users to take photos of plant inventory, capture receipts for expense auditing, and upload profile pictures.</td>
+                                <td><strong>Photos / Media Picker</strong></td>
+                                <td>Allows authorized users to optionally select profile pictures or customer photos from their device gallery.</td>
                                 <td>Optional (Prompted on feature use)</td>
                             </tr>
                             <tr>
@@ -859,13 +859,13 @@
                     <div class="section-number">5</div>
                     <h2>Multi-Tenancy Sandboxing & Isolation</h2>
                 </div>
-                <p>UrbanLeafs employs an architectural isolation model. Each nursery or business entity operates as an independent tenant under a distinct <code>factoryId</code>.</p>
+                <p>UrbanLeafs employs an architectural isolation model. Each factory or business entity operates as an independent tenant under a distinct <code>factoryId</code>.</p>
                 
                 <div class="callout callout-info">
                     <div class="callout-title">
                         <span>🏢</span> Strict Workspace Segregation
                     </div>
-                    <p>Information entered by one nursery or organization is completely invisible and unreachable to other organizations. All Firestore database read/write queries are strictly partitioned and validated against your authenticated tenant credential.</p>
+                    <p>Information entered by one factory or organization is completely invisible and unreachable to other organizations. All Firestore database read/write queries are strictly partitioned and validated against your authenticated tenant credential.</p>
                 </div>
             </section>
 
@@ -922,7 +922,7 @@
                     <div class="section-number">9</div>
                     <h2>Account & Data Deletion (Google Play Compliance)</h2>
                 </div>
-                <p>In accordance with Google Play and Apple App Store policies, users can request the permanent deletion of their account and associated operational records.</p>
+                <p>In accordance with Google Play policies, users can request the permanent deletion of their account and associated operational records.</p>
 
                 <div class="callout callout-warning">
                     <div class="callout-title">
@@ -935,7 +935,7 @@
                 <ol class="step-list">
                     <li class="step-item">
                         <strong>In-App Deletion Request:</strong>
-                        Open UrbanLeafs &rarr; Navigate to <em>Settings</em> &rarr; <em>Legal & Compliance</em> / <em>Privacy Settings</em> &rarr; Tap <em>Request Account Deletion</em>.
+                        Open UrbanLeafs &rarr; Navigate to <em>Settings</em> &rarr; <em>Help &amp; Support</em> / <em>Report a Problem</em> &rarr; Submit an account deletion request.
                     </li>
                     <li class="step-item">
                         <strong>Direct Support / Administrator Request:</strong>
